@@ -5,5 +5,10 @@
       "source": "/knight/:path*",
       "destination": "/:path*"
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "backup/knight-20261220": false
+    }
+  }
 }
